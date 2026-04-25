@@ -2,6 +2,6 @@ Welcome to the apps wiki!
 
 ***
 rules:
-no harrassment
-no spam
-have fun!
+* no spam
+* no hasrassment
+* have fun!
